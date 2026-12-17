@@ -1,0 +1,6 @@
+{
+  "name": "Observatorio Cronos",
+  "description": "Monitor en tiempo real de cuentas regresivas para eclipses solares, lluvias de meteoritos, solsticios y grandes sucesos mundiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
